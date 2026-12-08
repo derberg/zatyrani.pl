@@ -1010,5 +1010,16 @@
     "phone": "512637906",
     "distance": 15,
     "pace": 7
+  },
+  {
+    "uid": "bieg-8-12-2026-19-0-nieborowice-wierzbowa-4-10-7",
+    "type": "bieg",
+    "datetime": "08/12/2026 19:00",
+    "location": "Nieborowice – Wierzbowa 4",
+    "locationLink": "https://maps.app.goo.gl/1hiWUekjpgK7GpAN8",
+    "comment": "Latarki i ewentualne nakładki na buty",
+    "phone": "512637906",
+    "distance": 10,
+    "pace": 7
   }
 ]
