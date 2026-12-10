@@ -8,10 +8,10 @@ for (const line of readFileSync(".env.local", "utf8").split("\n")) {
 }
 
 const supabaseUrl = process.env.SUPABASE_URL;
-const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
 
 if (!supabaseUrl || !supabaseKey) {
-  console.error("Missing SUPABASE_URL or NEXT_PUBLIC_SUPABASE_ANON_KEY env vars");
+  console.error("Missing SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY env vars");
   process.exit(1);
 }
 

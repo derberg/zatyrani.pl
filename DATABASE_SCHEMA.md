@@ -191,15 +191,15 @@ CREATE INDEX idx_tshirt_payments_order_group
 
 ## Security
 
-Row Level Security (RLS) is disabled for all tables to allow API access:
+Row Level Security (RLS) is enabled on every table, with no policies. The API and the scripts use `SUPABASE_SERVICE_ROLE_KEY`, which skips RLS. The anon key gets no access. Never use the anon key on the server, and enable RLS on every new table (see `docs/sql/2026-12-10-enable-rls.sql`).
 
 ```sql
-ALTER TABLE niebocross_registrations DISABLE ROW LEVEL SECURITY;
-ALTER TABLE niebocross_auth_codes DISABLE ROW LEVEL SECURITY;
-ALTER TABLE niebocross_participants_v2 DISABLE ROW LEVEL SECURITY;
-ALTER TABLE niebocross_payments DISABLE ROW LEVEL SECURITY;
-ALTER TABLE niebocross_clubs DISABLE ROW LEVEL SECURITY;
-ALTER TABLE niebocross_tshirt_payments DISABLE ROW LEVEL SECURITY;
+ALTER TABLE niebocross_registrations ENABLE ROW LEVEL SECURITY;
+ALTER TABLE niebocross_auth_codes ENABLE ROW LEVEL SECURITY;
+ALTER TABLE niebocross_participants_v2 ENABLE ROW LEVEL SECURITY;
+ALTER TABLE niebocross_payments ENABLE ROW LEVEL SECURITY;
+ALTER TABLE niebocross_clubs ENABLE ROW LEVEL SECURITY;
+ALTER TABLE niebocross_tshirt_payments ENABLE ROW LEVEL SECURITY;
 ```
 
 ## Relationships

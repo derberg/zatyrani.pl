@@ -2,7 +2,7 @@ import { createClient } from "@supabase/supabase-js";
 
 function getSupabaseClient() {
   const url = process.env.SUPABASE_URL;
-  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key) throw new Error("Supabase URL or key is not configured.");
   return createClient(url, key);
 }
