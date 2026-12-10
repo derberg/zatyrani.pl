@@ -8,7 +8,7 @@
  *
  * HOW TO USE:
  *   1. Env vars come from .env.local:
- *      SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY, SENDGRID_API_KEY, SENDGRID_FROM_EMAIL
+ *      SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, SENDGRID_API_KEY, SENDGRID_FROM_EMAIL
  *   2. TEST RUN (recommended first): send only to one address, no state change:
  *        TEST_EMAIL=lpgornicki@gmail.com node --env-file=.env.local scripts/send-zewwilka-invite.js
  *   3. REAL RUN — send to all registrants:
@@ -128,9 +128,9 @@ function saveState(campaignState) {
 
 async function fetchAllRegistrations() {
   const url = process.env.SUPABASE_URL;
-  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key)
-    throw new Error("SUPABASE_URL or NEXT_PUBLIC_SUPABASE_ANON_KEY not set");
+    throw new Error("SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY not set");
 
   const supabase = createClient(url, key);
 

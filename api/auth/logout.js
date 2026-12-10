@@ -4,7 +4,7 @@ const SESSION_COOKIE_NAME = "zatyrani_session";
 
 function getSupabaseClient() {
   const url = process.env.SUPABASE_URL;
-  const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
 
   if (!url || !serviceKey) {
     throw new Error("Supabase URL or key is not configured.");

@@ -8,7 +8,7 @@
  * stays accurate regardless of which day in late May it goes out.
  *
  * HOW TO USE:
- *   1. Set env vars: SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY, SENDGRID_API_KEY, SENDGRID_FROM_EMAIL
+ *   1. Set env vars: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, SENDGRID_API_KEY, SENDGRID_FROM_EMAIL
  *   2. Optionally set TEST_EMAIL below for a dry run (does not update state)
  *   3. Run: node scripts/send-wilczy-last-days-reminder.js
  *
@@ -122,9 +122,9 @@ function saveState(campaignState) {
 
 async function fetchUnpaidRegistrations() {
   const url = process.env.SUPABASE_URL;
-  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key)
-    throw new Error("SUPABASE_URL or NEXT_PUBLIC_SUPABASE_ANON_KEY not set");
+    throw new Error("SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY not set");
 
   const supabase = createClient(url, key);
 

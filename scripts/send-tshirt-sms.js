@@ -13,7 +13,7 @@
  *   node scripts/send-tshirt-sms.js --batch --dry-run
  *
  * Required env vars: SMSAPI_TOKEN, SMSAPI_SENDER,
- *                    SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY
+ *                    SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY
  * For test mode: TEST_SMS_TO_NUMBER
  */
 
@@ -76,7 +76,7 @@ async function sendSms(phone, message) {
 async function getParticipants() {
   const supabase = createClient(
     process.env.SUPABASE_URL,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+    process.env.SUPABASE_SERVICE_ROLE_KEY
   );
 
   // Get all participants whose registration has a paid payment

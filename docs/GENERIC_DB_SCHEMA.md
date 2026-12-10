@@ -131,14 +131,14 @@ CREATE TABLE event_clubs (
 
 ## Security
 
-RLS disabled for all tables (API access via service key):
+Row Level Security (RLS) is enabled on every table, with no policies. The API and the scripts use `SUPABASE_SERVICE_ROLE_KEY`, which skips RLS. The anon key gets no access. Never use the anon key on the server, and enable RLS on every new table (see `docs/sql/2026-12-10-enable-rls.sql`).
 
 ```sql
-ALTER TABLE event_registrations DISABLE ROW LEVEL SECURITY;
-ALTER TABLE event_auth_codes DISABLE ROW LEVEL SECURITY;
-ALTER TABLE event_participants DISABLE ROW LEVEL SECURITY;
-ALTER TABLE event_payments DISABLE ROW LEVEL SECURITY;
-ALTER TABLE event_clubs DISABLE ROW LEVEL SECURITY;
+ALTER TABLE event_registrations ENABLE ROW LEVEL SECURITY;
+ALTER TABLE event_auth_codes ENABLE ROW LEVEL SECURITY;
+ALTER TABLE event_participants ENABLE ROW LEVEL SECURITY;
+ALTER TABLE event_payments ENABLE ROW LEVEL SECURITY;
+ALTER TABLE event_clubs ENABLE ROW LEVEL SECURITY;
 ```
 
 ## Relationships

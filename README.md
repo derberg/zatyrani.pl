@@ -17,7 +17,7 @@ All commands are run from the root of the project, from a terminal:
 
 ## Scripts
 
-All scripts require a `.env.local` file with `SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` set.
+All scripts require a `.env.local` file with `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` set.
 
 ### Payments report (`scripts/payments-report.js`)
 
