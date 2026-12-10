@@ -28,6 +28,7 @@ See [DATABASE_SCHEMA.md](DATABASE_SCHEMA.md) for the complete NieboCross databas
 - `niebocross_participants_v2` stores individual participant data with `first_name` and `last_name` columns
 - One registration can have multiple participants
 - One payment per registration (unique constraint)
+- Server code and scripts connect with `SUPABASE_SERVICE_ROLE_KEY`, never the anon key. Every new table gets `ALTER TABLE <name> ENABLE ROW LEVEL SECURITY;` with no policies.
 
 ### Internationalization (i18n)
 

@@ -18,3 +18,15 @@ END $$;
 
 -- Expect no rows:
 SELECT tablename FROM pg_tables WHERE schemaname = 'public' AND NOT rowsecurity;
+
+-- RLS does not protect views or SECURITY DEFINER functions: they run as their owner.
+-- Both queries should return no rows. For a view that shows up, run
+-- ALTER VIEW public.<name> SET (security_invoker = true); for a function, run
+-- REVOKE EXECUTE ON FUNCTION public.<name>(<args>) FROM anon, authenticated;
+SELECT viewname FROM pg_views WHERE schemaname = 'public'
+UNION ALL
+SELECT matviewname FROM pg_matviews WHERE schemaname = 'public';
+
+SELECT p.proname, pg_get_function_identity_arguments(p.oid) AS args
+FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace
+WHERE n.nspname = 'public' AND p.prosecdef;
