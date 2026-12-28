@@ -1,0 +1,722 @@
+[
+  {
+    "id": "Slask.Biega",
+    "name": "Śląsk Biega",
+    "url": "https://www.facebook.com/groups/Slask.Biega",
+    "privacy": "publiczna",
+    "members": "5,2 tys.",
+    "category": "bieganie-slask",
+    "approved": true,
+    "note": "Regulamin wprost zachęca do ogłaszania własnych biegów",
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Opis: reklamy organizowanych biegów są wskazane",
+      "activity": "166/mies."
+    }
+  },
+  {
+    "id": "5380091935448870",
+    "name": "Zawody biegowe woj. śląskie",
+    "url": "https://www.facebook.com/groups/5380091935448870",
+    "privacy": "publiczna",
+    "members": "9,5 tys.",
+    "category": "bieganie-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Grupa o zawodach w woj. śląskim, brak zasad",
+      "activity": "64/mies."
+    }
+  },
+  {
+    "id": "biegislaskie",
+    "name": "Biegi śląskie",
+    "url": "https://www.facebook.com/groups/biegislaskie",
+    "privacy": "publiczna",
+    "members": "248",
+    "category": "bieganie-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak opisu i zasad",
+      "activity": "13/mies."
+    }
+  },
+  {
+    "id": "853778271406824",
+    "name": "Biegam po Śląsku",
+    "url": "https://www.facebook.com/groups/853778271406824",
+    "privacy": "publiczna",
+    "members": "1 tys.",
+    "category": "bieganie-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Zasady: kultura, zakaz nękania; opis: wymiana info o biegach",
+      "activity": "61/mies."
+    }
+  },
+  {
+    "id": "651781002041415",
+    "name": "Silesia Marathon - Grupa Biegowa",
+    "url": "https://www.facebook.com/groups/651781002041415",
+    "privacy": "publiczna",
+    "members": "5,4 tys.",
+    "category": "bieganie-slask",
+    "approved": false,
+    "note": "Oficjalna grupa innej imprezy; promocja cudzego biegu ryzykowna"
+  },
+  {
+    "id": "397020600369532",
+    "name": "BIEGAJMY RAZEM - Katowice -spotkania biegowe",
+    "url": "https://www.facebook.com/groups/397020600369532",
+    "privacy": "publiczna",
+    "members": "459",
+    "category": "bieganie-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad (spotkania na AWF)",
+      "activity": "11/mies."
+    }
+  },
+  {
+    "id": "268684940261383",
+    "name": "Zabrzańskie Parkowe Bieganie",
+    "url": "https://www.facebook.com/groups/268684940261383",
+    "privacy": "publiczna",
+    "members": "401",
+    "category": "bieganie-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad (niedzielne bieganie w parku)",
+      "activity": "4/mies."
+    }
+  },
+  {
+    "id": "261962287274732",
+    "name": "Wspólne bieganie - Rybnik",
+    "url": "https://www.facebook.com/groups/261962287274732",
+    "privacy": "publiczna",
+    "members": "305",
+    "category": "bieganie-slask",
+    "approved": false,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "0/mies. – martwa"
+    },
+    "note": "Grupa wstrzymana przez admina (od lipca 2026), nie da się dołączyć"
+  },
+  {
+    "id": "treningiiwypadywrybniku",
+    "name": "TRENINGI i WYPADY w Rybniku",
+    "url": "https://www.facebook.com/groups/treningiiwypadywrybniku",
+    "privacy": "publiczna",
+    "members": "265",
+    "category": "bieganie-slask",
+    "approved": false,
+    "note": "Mało aktywna, głównie reklamy. Odrzucona przez organizatora"
+  },
+  {
+    "id": "262402483950618",
+    "name": "Biegające Tychy",
+    "url": "https://www.facebook.com/groups/262402483950618",
+    "privacy": "prywatna",
+    "members": "1,9 tys.",
+    "category": "bieganie-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Opis: informowanie o wszystkim co wiąże się z bieganiem",
+      "activity": "7/mies."
+    }
+  },
+  {
+    "id": "645324840251142",
+    "name": "Zajęcia biegowe Aktywny Śląski",
+    "url": "https://www.facebook.com/groups/645324840251142",
+    "privacy": "prywatna",
+    "members": "1,2 tys.",
+    "category": "bieganie-slask",
+    "approved": false,
+    "note": "Regulamin: zakaz promocji i spamu"
+  },
+  {
+    "id": "1881760502800499",
+    "name": "Biegi dla dzieci Śląsk",
+    "url": "https://www.facebook.com/groups/1881760502800499",
+    "privacy": "publiczna",
+    "members": "86",
+    "category": "bieganie-slask",
+    "approved": true,
+    "variant": 3,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Zasada 3: organizatorzy biegów mogą publikować wydarzenia bez spamu",
+      "activity": "?"
+    }
+  },
+  {
+    "id": "562567597204930",
+    "name": "Bieganie Bielsko-Biała i okolice",
+    "url": "https://www.facebook.com/groups/562567597204930",
+    "privacy": "publiczna",
+    "members": "2 tys.",
+    "category": "bieganie-slask",
+    "approved": false,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Opis: kontakt chętnych na zawody, brak zasad",
+      "activity": "?"
+    },
+    "note": "Ponad 50 km od Nieborowic (Bielsko-Biała). Jesteśmy członkami, bo dołączyliśmy przed przyjęciem limitu 50 km"
+  },
+  {
+    "id": "527032668122396",
+    "name": "ZATYRANI Gmina Pilchowice",
+    "url": "https://www.facebook.com/groups/527032668122396",
+    "privacy": "prywatna",
+    "members": "43",
+    "category": "bieganie-slask",
+    "approved": false,
+    "note": "Nasza grupa ZATYRANI. Nie publikować w kampaniach"
+  },
+  {
+    "id": "1051607110730898",
+    "name": "Opolskie Bieganie",
+    "url": "https://www.facebook.com/groups/1051607110730898",
+    "privacy": "publiczna",
+    "members": "322",
+    "category": "bieganie-okolice",
+    "approved": false,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Opis: udostępniajmy biegi w rejonie",
+      "activity": "?"
+    },
+    "note": "Ponad 50 km od Nieborowic. Jesteśmy członkami, bo dołączyliśmy przed przyjęciem limitu 50 km"
+  },
+  {
+    "id": "776639600967523",
+    "name": "Zawody biegowe woj. dolnośląskie & opolskie",
+    "url": "https://www.facebook.com/groups/776639600967523",
+    "privacy": "publiczna",
+    "members": "1,8 tys.",
+    "category": "bieganie-okolice",
+    "approved": false,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Grupa o zawodach, brak zasad",
+      "activity": "55/mies."
+    },
+    "note": "Ponad 50 km od Nieborowic. Jesteśmy członkami, bo dołączyliśmy przed przyjęciem limitu 50 km"
+  },
+  {
+    "id": "631578058062385",
+    "name": "Nordic walking Aktywny Śląski",
+    "url": "https://www.facebook.com/groups/631578058062385",
+    "privacy": "prywatna",
+    "members": "725",
+    "category": "nw-slask",
+    "approved": false,
+    "note": "Regulamin: zakaz promocji i spamu"
+  },
+  {
+    "id": "1322028599036035",
+    "name": "Orzesze Nordic Walking",
+    "url": "https://www.facebook.com/groups/1322028599036035",
+    "privacy": "publiczna",
+    "members": "135",
+    "category": "nw-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "7/mies."
+    }
+  },
+  {
+    "id": "721691492079151",
+    "name": "Nordic Walking Powiatu Mikołowskiego",
+    "url": "https://www.facebook.com/groups/721691492079151",
+    "privacy": "publiczna",
+    "members": "559",
+    "category": "nw-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "25/mies."
+    }
+  },
+  {
+    "id": "782898976135746",
+    "name": "Nordic Walking Rybnik \"Wędruj z Nami\".",
+    "url": "https://www.facebook.com/groups/782898976135746",
+    "privacy": "publiczna",
+    "members": "179",
+    "category": "nw-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "12/mies."
+    }
+  },
+  {
+    "id": "1148562423039941",
+    "name": "Nordic Walking Senior Czerwionka Leszczyny & Gliwice",
+    "url": "https://www.facebook.com/groups/1148562423039941",
+    "privacy": "publiczna",
+    "members": "74",
+    "category": "nw-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "0/mies. – martwa"
+    }
+  },
+  {
+    "id": "1138073247407988",
+    "name": "Nordic Walking Senior Gliwice Aktywne Endorfiny",
+    "url": "https://www.facebook.com/groups/1138073247407988",
+    "privacy": "publiczna",
+    "members": "23",
+    "category": "nw-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "0/mies. – martwa"
+    }
+  },
+  {
+    "id": "846165652895210",
+    "name": "nordic walking - Gliwice",
+    "url": "https://www.facebook.com/groups/846165652895210",
+    "privacy": "prywatna",
+    "members": "48",
+    "category": "nw-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "0/mies. – martwa"
+    }
+  },
+  {
+    "id": "410727852363011",
+    "name": "Nordic Walking w Gliwicach",
+    "url": "https://www.facebook.com/groups/410727852363011",
+    "privacy": "publiczna",
+    "members": "67",
+    "category": "nw-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad, pełna otwartość",
+      "activity": "0/mies. – martwa"
+    }
+  },
+  {
+    "id": "405321086309624",
+    "name": "Nordic Walking - Gliwice,Rybnik,Rudy",
+    "url": "https://www.facebook.com/groups/405321086309624",
+    "privacy": "publiczna",
+    "members": "7",
+    "category": "nw-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "0/mies. – martwa, 7 członków"
+    }
+  },
+  {
+    "id": "700999956583919",
+    "name": "Najlepsze trasy Nordic Walking w Knurowie i okolicach",
+    "url": "https://www.facebook.com/groups/700999956583919",
+    "privacy": "publiczna",
+    "members": "88",
+    "category": "nw-slask",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "0/mies. – martwa"
+    }
+  },
+  {
+    "id": "nordicwalkingopole",
+    "name": "Nordic Walking Poland / Opole",
+    "url": "https://www.facebook.com/groups/nordicwalkingopole",
+    "privacy": "publiczna",
+    "members": "160",
+    "category": "nw-okolice",
+    "approved": false,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Opis: info o wydarzeniach sportowo-rekreacyjnych",
+      "activity": "8/mies."
+    },
+    "note": "Ponad 50 km od Nieborowic. Jesteśmy członkami, bo dołączyliśmy przed przyjęciem limitu 50 km"
+  },
+  {
+    "id": "780142298847301",
+    "name": "Imprezy biegowe - co, gdzie, kiedy?",
+    "url": "https://www.facebook.com/groups/780142298847301",
+    "privacy": "publiczna",
+    "members": "78 tys.",
+    "category": "kalendarz-ogolnopolski",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Opis: polecanie zawodów biegowych",
+      "activity": "590/mies."
+    }
+  },
+  {
+    "id": "biegiwpolsce",
+    "name": "Biegi w Polsce",
+    "url": "https://www.facebook.com/groups/biegiwpolsce",
+    "privacy": "publiczna",
+    "members": "49 tys.",
+    "category": "kalendarz-ogolnopolski",
+    "approved": true,
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Zasady: tylko bieganie, zakaz ogłoszeń o pracę",
+      "activity": "115/mies."
+    }
+  },
+  {
+    "id": "235355313496727",
+    "name": "Biegi charytatywne",
+    "url": "https://www.facebook.com/groups/235355313496727",
+    "privacy": "publiczna",
+    "members": "5,9 tys.",
+    "category": "kalendarz-ogolnopolski",
+    "approved": true,
+    "variant": 4,
+    "note": "Tylko biegi charytatywne. Wymaga szablonu: Nazwa/Gdzie/Kiedy/Dystans/Dla kogo/Strona. Nie używać dla wydarzeń niecharytatywnych.",
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Opis: organizatorzy dodają biegi wg szablonu",
+      "activity": "26/mies."
+    },
+    "charityOnly": true
+  },
+  {
+    "id": "pucharpolskinw",
+    "name": "Puchar Nordic Walking",
+    "url": "https://www.facebook.com/groups/pucharpolskinw",
+    "privacy": "publiczna",
+    "members": "1,4 tys.",
+    "category": "kalendarz-ogolnopolski",
+    "approved": false,
+    "note": "Grupa jednego cyklu (Koszalin), nie ogólny kalendarz"
+  },
+  {
+    "id": "459005354255702",
+    "name": "Biegamy w lesie",
+    "url": "https://www.facebook.com/groups/459005354255702",
+    "privacy": "publiczna",
+    "members": "4,7 tys.",
+    "category": "bieganie-ogolnopolskie",
+    "approved": false
+  },
+  {
+    "id": "1116783312199483",
+    "name": "Nordic Walking - Razem",
+    "url": "https://www.facebook.com/groups/1116783312199483",
+    "privacy": "publiczna",
+    "members": "5,5 tys.",
+    "category": "nw-ogolnopolskie",
+    "approved": false
+  },
+  {
+    "id": "NordicWalkingPoland",
+    "name": "Nordic Walking Poland",
+    "url": "https://www.facebook.com/groups/NordicWalkingPoland",
+    "privacy": "publiczna",
+    "members": "24 tys.",
+    "category": "nw-ogolnopolskie",
+    "approved": false
+  },
+  {
+    "id": "184451404305727",
+    "name": "Żernica / Nieborowice - Gmina Pilchowice",
+    "url": "https://www.facebook.com/groups/184451404305727",
+    "privacy": "publiczna",
+    "members": "2,9 tys.",
+    "category": "lokalna-spolecznosc",
+    "approved": false
+  },
+  {
+    "id": "892224992025498",
+    "name": "Żernica/Nieborowice - społeczność",
+    "url": "https://www.facebook.com/groups/892224992025498",
+    "privacy": "prywatna",
+    "members": "339",
+    "category": "lokalna-spolecznosc",
+    "approved": false
+  },
+  {
+    "id": "sosnicowice24.info",
+    "name": "Sośnicowice24.info",
+    "url": "https://www.facebook.com/groups/sosnicowice24.info",
+    "privacy": "publiczna",
+    "members": "5,6 tys.",
+    "category": "lokalna-spolecznosc",
+    "approved": false
+  },
+  {
+    "id": "1649278909039721",
+    "name": "Pilchów - nasze sołectwo",
+    "url": "https://www.facebook.com/groups/1649278909039721",
+    "privacy": "publiczna",
+    "members": "273",
+    "category": "lokalna-spolecznosc",
+    "approved": false
+  },
+  {
+    "id": "397293610932133",
+    "name": "Jejkowice Biegają",
+    "url": "https://www.facebook.com/groups/397293610932133",
+    "privacy": "publiczna",
+    "members": "498",
+    "category": "bieganie-slask",
+    "approved": true,
+    "note": "Jejkowice k. Rybnika; aktywna",
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "20/mies."
+    }
+  },
+  {
+    "id": "1413288770075428",
+    "name": "SuperBiegacz - Chorzów",
+    "url": "https://www.facebook.com/groups/1413288770075428",
+    "privacy": "publiczna",
+    "members": "80",
+    "category": "bieganie-slask",
+    "approved": true,
+    "note": "Chorzów, Stadion Miejski",
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad (akcja miejska Chorzów)",
+      "activity": "1/mies."
+    }
+  },
+  {
+    "id": "294525757246727",
+    "name": "40-latek Tychy Klub biegacza",
+    "url": "https://www.facebook.com/groups/294525757246727",
+    "privacy": "publiczna",
+    "members": "426",
+    "category": "bieganie-slask",
+    "approved": true,
+    "note": "12/2026: admin odrzucił post bez podania powodu. Przed kolejną kampanią zapytać admina",
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "9/mies."
+    }
+  },
+  {
+    "id": "170813293608519",
+    "name": "Podlesie Nordic Walking",
+    "url": "https://www.facebook.com/groups/170813293608519",
+    "privacy": "publiczna",
+    "members": "251",
+    "category": "nw-slask",
+    "approved": true,
+    "note": "Katowice-Podlesie; aktywna",
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Opis: zachęcamy do publikowania zajęć",
+      "activity": "19/mies."
+    }
+  },
+  {
+    "id": "1372439721594376",
+    "name": "Nordic Walking Team Racibórz",
+    "url": "https://www.facebook.com/groups/1372439721594376",
+    "privacy": "prywatna",
+    "members": "15",
+    "category": "nw-slask",
+    "approved": true,
+    "note": "Racibórz",
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Brak zasad",
+      "activity": "2/mies."
+    }
+  },
+  {
+    "id": "nordicwalkingpietrowicewielkie",
+    "name": "Nordic Walking Poland / Pietrowice Wielkie i Racibórz",
+    "url": "https://www.facebook.com/groups/nordicwalkingpietrowicewielkie",
+    "privacy": "publiczna",
+    "members": "201",
+    "category": "nw-slask",
+    "approved": true,
+    "note": "Brak postów w ostatnim miesiącu",
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Opis: info o wydarzeniach",
+      "activity": "0/mies. – martwa"
+    }
+  },
+  {
+    "id": "155869748495110",
+    "name": "Kalendarz Biegów",
+    "url": "https://www.facebook.com/groups/155869748495110",
+    "privacy": "prywatna",
+    "members": "20 tys.",
+    "category": "kalendarz-ogolnopolski",
+    "approved": true,
+    "note": "Brak postów w ostatnim miesiącu; post może czekać na akceptację",
+    "rulesCheck": {
+      "date": "2026-12-20",
+      "verdict": "ok",
+      "why": "Opis: proszę podawać nazwę imprezy, datę, link do zapisów",
+      "activity": "0/mies. (posty prawdopodobnie zatwierdzane)"
+    }
+  },
+  {
+    "id": "1644168272500106",
+    "name": "Jastrzębskie bieganie",
+    "url": "https://www.facebook.com/groups/1644168272500106",
+    "privacy": "publiczna",
+    "members": "340",
+    "category": "bieganie-slask",
+    "approved": false,
+    "note": "Regulamin: zakaz promocji / spamu"
+  },
+  {
+    "id": "223323111170986",
+    "name": "Pogoria Biega",
+    "url": "https://www.facebook.com/groups/223323111170986",
+    "privacy": "publiczna",
+    "members": "1,2 tys.",
+    "category": "bieganie-slask",
+    "approved": false,
+    "note": "Opis: reklamy będą usuwane"
+  },
+  {
+    "id": "grupa.mb",
+    "name": "Miechowicka Grupa Biegowa",
+    "url": "https://www.facebook.com/groups/grupa.mb",
+    "privacy": "prywatna",
+    "members": "232",
+    "category": "bieganie-slask",
+    "approved": false,
+    "note": "Regulamin: zakaz spamu i autopromocji"
+  },
+  {
+    "id": "438247696687411",
+    "name": "Wydarzenia Biegowe",
+    "url": "https://www.facebook.com/groups/438247696687411",
+    "privacy": "prywatna",
+    "members": "7,9 tys.",
+    "category": "kalendarz-ogolnopolski",
+    "approved": false,
+    "note": "Reklama wydarzeń tylko płatna (regulamin)"
+  },
+  {
+    "id": "grupaextremejura",
+    "name": "Jurajskie Biegi Przełajowe",
+    "url": "https://www.facebook.com/groups/grupaextremejura",
+    "privacy": "publiczna",
+    "members": "1,4 tys.",
+    "category": "bieganie-okolice",
+    "approved": false,
+    "note": "Grupa innego organizatora (ExtremeJura)"
+  },
+  {
+    "id": "1131854958002233",
+    "name": "Nordic Walking - osiedle Ruda",
+    "url": "https://www.facebook.com/groups/1131854958002233",
+    "privacy": "publiczna",
+    "members": "300",
+    "category": "nw-slask",
+    "approved": false,
+    "note": "Nie wiadomo, które to miasto"
+  },
+  {
+    "id": "9131220950312030",
+    "name": "Nordic walking Katowice",
+    "url": "https://www.facebook.com/groups/9131220950312030",
+    "privacy": "publiczna",
+    "members": "6",
+    "category": "nw-slask",
+    "approved": false,
+    "note": "6 członków, martwa"
+  },
+  {
+    "id": "406788249498084",
+    "name": "Bieganie Sosnowiec",
+    "url": "https://www.facebook.com/groups/406788249498084",
+    "privacy": "publiczna",
+    "members": "11",
+    "category": "bieganie-slask",
+    "approved": false,
+    "note": "11 członków, martwa"
+  },
+  {
+    "id": "150127009025155",
+    "name": "Bieganie - Dąbrowa Górnicza",
+    "url": "https://www.facebook.com/groups/150127009025155",
+    "privacy": "prywatna",
+    "members": "81",
+    "category": "bieganie-slask",
+    "approved": false,
+    "note": "Martwa"
+  },
+  {
+    "id": "1015691938794738",
+    "name": "biegi przełajowe na politechnice śląskiej",
+    "url": "https://www.facebook.com/groups/1015691938794738",
+    "privacy": "publiczna",
+    "members": "161",
+    "category": "bieganie-slask",
+    "approved": false,
+    "note": "Akademicka, martwa"
+  }
+]

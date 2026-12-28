@@ -1,0 +1,590 @@
+{
+  "groups": {
+    "780142298847301": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T10:35:01.564Z",
+      "joinedAt": "2026-12-20T18:45:43.916Z",
+      "variant": 1,
+      "postedAt": "2026-12-23T10:35:01.564Z",
+      "postUrl": "https://www.facebook.com/groups/780142298847301/posts/3226360567558783/"
+    },
+    "biegiwpolsce": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T17:30:54.458Z",
+      "joinedAt": "2026-12-20T18:52:38.308Z",
+      "variant": 2,
+      "postedAt": "2026-12-23T10:52:13.412Z",
+      "postUrl": "https://www.facebook.com/groups/biegiwpolsce/posts/4083197358484024/",
+      "approvalSeenAt": "2026-12-23T17:30:54.458Z"
+    },
+    "5380091935448870": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T11:08:51.955Z",
+      "joinedAt": "2026-12-20T18:58:17.520Z",
+      "variant": 3,
+      "postedAt": "2026-12-23T11:08:51.955Z",
+      "postUrl": "https://www.facebook.com/groups/5380091935448870/posts/27869574449407298/",
+      "note": "approved by admin"
+    },
+    "Slask.Biega": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T11:31:09.586Z",
+      "joinedAt": "2026-12-20T19:05:45.817Z",
+      "variant": 1,
+      "postedAt": "2026-12-23T11:31:09.586Z",
+      "postUrl": "https://www.facebook.com/groups/Slask.Biega/posts/4578850569045872/"
+    },
+    "235355313496727": {
+      "status": "post-pending-approval",
+      "updatedAt": "2026-12-23T11:41:38.110Z",
+      "joinedAt": "2026-12-20T19:10:16.149Z",
+      "variant": 4,
+      "postedAt": "2026-12-23T11:41:38.110Z"
+    },
+    "776639600967523": {
+      "status": "skipped",
+      "updatedAt": "2026-12-20T19:19:07.897Z",
+      "joinedAt": "2026-12-20T19:19:07.897Z",
+      "note": "ponad 50 km"
+    },
+    "562567597204930": {
+      "status": "skipped",
+      "updatedAt": "2026-12-20T19:26:56.171Z",
+      "joinedAt": "2026-12-20T19:26:56.171Z",
+      "note": "za daleko (Bielsko-Biała) – decyzja organizatora"
+    },
+    "262402483950618": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T13:13:49.798Z",
+      "joinClickedAt": "2026-12-20T19:35:24.487Z",
+      "joinedAt": "2026-12-23T08:29:01.878Z",
+      "note": "admin approved (seen 2026-12-23)",
+      "variant": 2,
+      "postedAt": "2026-12-23T13:13:49.798Z",
+      "postUrl": "https://www.facebook.com/groups/262402483950618/posts/3306706752853494/"
+    },
+    "853778271406824": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T11:59:05.929Z",
+      "joinedAt": "2026-12-20T19:43:24.125Z",
+      "variant": 1,
+      "postedAt": "2026-12-23T11:59:05.929Z",
+      "postUrl": "https://www.facebook.com/groups/853778271406824/posts/30328392943518633/"
+    },
+    "721691492079151": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T12:17:45.525Z",
+      "joinedAt": "2026-12-20T19:48:59.932Z",
+      "variant": 2,
+      "postedAt": "2026-12-23T12:17:45.525Z",
+      "postUrl": "https://www.facebook.com/groups/721691492079151/posts/2286895025558782/"
+    },
+    "397293610932133": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T17:30:54.482Z",
+      "joinedAt": "2026-12-20T19:54:11.247Z",
+      "variant": 3,
+      "postedAt": "2026-12-23T12:34:43.300Z",
+      "postUrl": "https://www.facebook.com/groups/397293610932133/posts/2085558155438995/",
+      "approvalSeenAt": "2026-12-23T17:30:54.482Z"
+    },
+    "170813293608519": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T12:53:10.554Z",
+      "joinedAt": "2026-12-20T20:01:54.044Z",
+      "variant": 1,
+      "postedAt": "2026-12-23T12:53:10.554Z",
+      "postUrl": "https://www.facebook.com/groups/170813293608519/posts/2078917786131384/"
+    },
+    "biegislaskie": {
+      "status": "post-pending-approval",
+      "updatedAt": "2026-12-23T13:25:05.074Z",
+      "joinedAt": "2026-12-23T08:29:21.150Z",
+      "variant": 3,
+      "postedAt": "2026-12-23T13:25:05.074Z"
+    },
+    "397020600369532": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T13:43:39.640Z",
+      "joinedAt": "2026-12-23T08:34:32.866Z",
+      "variant": 1,
+      "postedAt": "2026-12-23T13:43:39.640Z",
+      "postUrl": "https://www.facebook.com/groups/397020600369532/posts/40700792769565483/"
+    },
+    "1881760502800499": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T14:11:02.584Z",
+      "joinedAt": "2026-12-23T08:41:54.158Z",
+      "variant": 3,
+      "postedAt": "2026-12-23T14:11:02.584Z",
+      "postUrl": "https://www.facebook.com/groups/1881760502800499/posts/1966134117696470/"
+    },
+    "294525757246727": {
+      "status": "post-declined",
+      "updatedAt": "2026-12-23T17:30:54.526Z",
+      "joinedAt": "2026-12-23T08:47:15.135Z",
+      "variant": 2,
+      "postedAt": "2026-12-23T13:55:40.753Z",
+      "note": "Admin odrzucił post 23.12"
+    },
+    "nordicwalkingopole": {
+      "status": "skipped",
+      "updatedAt": "2026-12-23T08:52:07.140Z",
+      "joinedAt": "2026-12-23T08:52:07.140Z",
+      "note": "ponad 50 km"
+    },
+    "782898976135746": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T14:25:50.352Z",
+      "joinedAt": "2026-12-23T08:58:54.208Z",
+      "variant": 1,
+      "postedAt": "2026-12-23T14:25:50.352Z",
+      "postUrl": "https://www.facebook.com/groups/782898976135746/posts/1806679147091052/"
+    },
+    "1322028599036035": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T17:30:54.504Z",
+      "joinedAt": "2026-12-23T09:04:37.808Z",
+      "variant": 2,
+      "postedAt": "2026-12-23T14:35:23.195Z",
+      "postUrl": "https://www.facebook.com/groups/1322028599036035/posts/1858734302032126/",
+      "approvalSeenAt": "2026-12-23T17:30:54.504Z"
+    },
+    "1051607110730898": {
+      "status": "skipped",
+      "updatedAt": "2026-12-23T09:09:45.127Z",
+      "joinedAt": "2026-12-23T09:09:45.127Z",
+      "note": "ponad 50 km"
+    },
+    "268684940261383": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T14:49:20.181Z",
+      "joinedAt": "2026-12-23T09:15:31.596Z",
+      "variant": 3,
+      "postedAt": "2026-12-23T14:49:20.181Z",
+      "postUrl": "https://www.facebook.com/groups/268684940261383/posts/2633171643812689/"
+    },
+    "155869748495110": {
+      "status": "join-requested",
+      "updatedAt": "2026-12-23T09:22:28.980Z",
+      "joinClickedAt": "2026-12-23T09:22:28.980Z"
+    },
+    "1413288770075428": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T15:02:50.313Z",
+      "joinedAt": "2026-12-23T09:28:00.950Z",
+      "variant": 1,
+      "postedAt": "2026-12-23T15:02:50.313Z",
+      "postUrl": "https://www.facebook.com/groups/1413288770075428/posts/1647717879965848/"
+    },
+    "1372439721594376": {
+      "status": "join-requested",
+      "updatedAt": "2026-12-23T09:36:58.605Z",
+      "joinClickedAt": "2026-12-23T09:36:58.605Z"
+    },
+    "261962287274732": {
+      "status": "skipped",
+      "updatedAt": "2026-12-23T15:04:51.301Z",
+      "note": "Grupa wstrzymana przez admina (lipiec 2026), nie da się dołączyć"
+    },
+    "1148562423039941": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T18:07:28.195Z",
+      "joinedAt": "2026-12-23T15:04:51.335Z",
+      "variant": 2,
+      "postedAt": "2026-12-23T18:07:28.195Z",
+      "postUrl": "https://www.facebook.com/groups/1148562423039941/posts/1851271729435670/"
+    },
+    "1138073247407988": {
+      "status": "posted",
+      "updatedAt": "2026-12-23T18:28:11.031Z",
+      "joinedAt": "2026-12-23T15:04:51.364Z",
+      "variant": 3,
+      "postedAt": "2026-12-23T18:28:11.031Z",
+      "postUrl": "https://www.facebook.com/groups/1138073247407988/posts/1831993381349301/"
+    },
+    "410727852363011": {
+      "status": "post-pending-approval",
+      "updatedAt": "2026-12-23T18:39:37.578Z",
+      "joinedAt": "2026-12-23T15:04:51.395Z",
+      "variant": 1,
+      "postedAt": "2026-12-23T18:39:37.578Z"
+    },
+    "405321086309624": {
+      "status": "post-pending-approval",
+      "updatedAt": "2026-12-23T18:59:44.859Z",
+      "joinedAt": "2026-12-23T15:04:51.427Z",
+      "variant": 2,
+      "postedAt": "2026-12-23T18:59:44.859Z"
+    },
+    "700999956583919": {
+      "status": "post-pending-approval",
+      "updatedAt": "2026-12-23T19:19:17.984Z",
+      "joinedAt": "2026-12-23T15:04:51.460Z",
+      "variant": 3,
+      "postedAt": "2026-12-23T19:19:17.984Z"
+    },
+    "nordicwalkingpietrowicewielkie": {
+      "status": "post-pending-approval",
+      "updatedAt": "2026-12-23T19:30:26.964Z",
+      "joinedAt": "2026-12-23T15:04:51.490Z",
+      "variant": 1,
+      "postedAt": "2026-12-23T19:30:26.964Z"
+    },
+    "846165652895210": {
+      "status": "join-requested",
+      "updatedAt": "2026-12-23T15:04:51.519Z",
+      "joinClickedAt": "2026-12-23T15:04:51.519Z"
+    }
+  },
+  "actions": [
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "780142298847301",
+      "at": "2026-12-20T18:45:43.916Z"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "biegiwpolsce",
+      "at": "2026-12-20T18:52:38.308Z"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "5380091935448870",
+      "at": "2026-12-20T18:58:17.520Z"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "Slask.Biega",
+      "at": "2026-12-20T19:05:45.817Z"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "235355313496727",
+      "at": "2026-12-20T19:10:16.149Z"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "776639600967523",
+      "at": "2026-12-20T19:19:07.897Z"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "562567597204930",
+      "at": "2026-12-20T19:26:56.171Z"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "262402483950618",
+      "at": "2026-12-20T19:35:24.487Z"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "853778271406824",
+      "at": "2026-12-20T19:43:24.125Z"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "721691492079151",
+      "at": "2026-12-20T19:48:59.932Z"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "397293610932133",
+      "at": "2026-12-20T19:54:11.247Z"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "join",
+      "group": "170813293608519",
+      "at": "2026-12-20T20:01:54.044Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "biegislaskie",
+      "at": "2026-12-23T08:29:21.150Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "397020600369532",
+      "at": "2026-12-23T08:34:32.866Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "1881760502800499",
+      "at": "2026-12-23T08:41:54.158Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "294525757246727",
+      "at": "2026-12-23T08:47:15.135Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "nordicwalkingopole",
+      "at": "2026-12-23T08:52:07.140Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "782898976135746",
+      "at": "2026-12-23T08:58:54.208Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "1322028599036035",
+      "at": "2026-12-23T09:04:37.808Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "1051607110730898",
+      "at": "2026-12-23T09:09:45.127Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "268684940261383",
+      "at": "2026-12-23T09:15:31.596Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "155869748495110",
+      "at": "2026-12-23T09:22:28.980Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "1413288770075428",
+      "at": "2026-12-23T09:28:00.950Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "1372439721594376",
+      "at": "2026-12-23T09:36:58.605Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "780142298847301",
+      "at": "2026-12-23T10:35:01.564Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "biegiwpolsce",
+      "at": "2026-12-23T10:52:13.412Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "5380091935448870",
+      "at": "2026-12-23T11:08:51.955Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "Slask.Biega",
+      "at": "2026-12-23T11:31:09.586Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "235355313496727",
+      "at": "2026-12-23T11:41:38.110Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "853778271406824",
+      "at": "2026-12-23T11:59:05.929Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "721691492079151",
+      "at": "2026-12-23T12:17:45.525Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "397293610932133",
+      "at": "2026-12-23T12:34:43.300Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "170813293608519",
+      "at": "2026-12-23T12:53:10.554Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "262402483950618",
+      "at": "2026-12-23T13:13:49.798Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "biegislaskie",
+      "at": "2026-12-23T13:25:05.074Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "397020600369532",
+      "at": "2026-12-23T13:43:39.640Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "294525757246727",
+      "at": "2026-12-23T13:55:40.753Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "1881760502800499",
+      "at": "2026-12-23T14:11:02.584Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "782898976135746",
+      "at": "2026-12-23T14:25:50.352Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "1322028599036035",
+      "at": "2026-12-23T14:35:23.195Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "268684940261383",
+      "at": "2026-12-23T14:49:20.181Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "1413288770075428",
+      "at": "2026-12-23T15:02:50.313Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "1148562423039941",
+      "at": "2026-12-23T15:04:51.335Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "1138073247407988",
+      "at": "2026-12-23T15:04:51.364Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "410727852363011",
+      "at": "2026-12-23T15:04:51.395Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "405321086309624",
+      "at": "2026-12-23T15:04:51.427Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "700999956583919",
+      "at": "2026-12-23T15:04:51.460Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "nordicwalkingpietrowicewielkie",
+      "at": "2026-12-23T15:04:51.490Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "join",
+      "group": "846165652895210",
+      "at": "2026-12-23T15:04:51.519Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "approved",
+      "group": "biegiwpolsce",
+      "at": "2026-12-23T17:30:54.458Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "approved",
+      "group": "397293610932133",
+      "at": "2026-12-23T17:30:54.482Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "approved",
+      "group": "1322028599036035",
+      "at": "2026-12-23T17:30:54.504Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "1148562423039941",
+      "at": "2026-12-23T18:07:28.195Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "1138073247407988",
+      "at": "2026-12-23T18:28:11.031Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "410727852363011",
+      "at": "2026-12-23T18:39:37.578Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "405321086309624",
+      "at": "2026-12-23T18:59:44.859Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "700999956583919",
+      "at": "2026-12-23T19:19:17.984Z"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "publish",
+      "group": "nordicwalkingpietrowicewielkie",
+      "at": "2026-12-23T19:30:26.964Z"
+    }
+  ]
+}
