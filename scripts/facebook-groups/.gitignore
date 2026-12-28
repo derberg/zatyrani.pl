@@ -1,0 +1,5 @@
+.chrome-profile/
+node_modules/
+state.json
+screenshots/
+preview.html

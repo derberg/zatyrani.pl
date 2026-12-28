@@ -1,0 +1,13 @@
+{
+  "name": "niebocross-facebook-groups",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dry-run": "node post.mjs --dry-run",
+    "post": "node post.mjs",
+    "status": "node post.mjs --status"
+  },
+  "dependencies": {
+    "playwright": "^1.56.0"
+  }
+}
