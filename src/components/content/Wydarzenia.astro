@@ -69,6 +69,16 @@ const eventsWithAssignedImages = futureEvents.map(event => ({
   <div class="grid md:grid-cols-3 gap-8">
     {eventsWithAssignedImages.map((event) => <EventCard {...event} assignedFallbackImage={event.assignedFallbackImage} t={t} />)}
   </div>
+
+  <p class="mt-12 text-center text-gray-600">
+    {t("events.calendar_text")}{" "}
+    <a
+      href="https://www.leszy.run/kalendarz"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="font-semibold text-purple-600 underline hover:text-purple-700"
+    >{t("events.calendar_link")}</a>
+  </p>
 </div>
 
 <script>

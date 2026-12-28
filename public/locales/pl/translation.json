@@ -63,6 +63,7 @@
     "logo_alt": "Logo ZATYRANI"
   },
   "home": {
+    "timing_text": "Pomiar czasu i zapisy na nasze biegi:",
     "meta_title": "Zatyrani Gratisownia.pl Gmina Pilchowice",
     "upcoming_trainings": "Nadchodzące treningi",
     "more_news": "Więcej aktualności",
@@ -147,6 +148,8 @@
     "check_tomorrow": "Sprawdź jutro!"
   },
   "events": {
+    "calendar_text": "Szukasz innych startów?",
+    "calendar_link": "Kalendarz biegów w Polsce",
     "meta_title": "Zatyrani - Wydarzenia",
     "page_title": "Wydarzenia",
     "page_subtitle": "Wszystkie wydarzenia małe i duże gdzie spotkać można jakąś Zatyryuskę bądź Zatyrusa.",

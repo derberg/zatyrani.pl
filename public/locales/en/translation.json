@@ -63,6 +63,7 @@
     "logo_alt": "ZATYRANI logo"
   },
   "home": {
+    "timing_text": "Timing and registration for our races:",
     "meta_title": "Zatyrani Gratisownia.pl Gmina Pilchowice",
     "upcoming_trainings": "Upcoming trainings",
     "more_news": "More news",
@@ -147,6 +148,8 @@
     "check_tomorrow": "Check back tomorrow!"
   },
   "events": {
+    "calendar_text": "Looking for more races?",
+    "calendar_link": "Calendar of running events in Poland",
     "meta_title": "Zatyrani - Events",
     "page_title": "Events",
     "page_subtitle": "All events big and small where you can meet members of Zatyrani.",
