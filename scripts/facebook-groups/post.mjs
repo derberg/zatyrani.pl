@@ -12,11 +12,14 @@
 //   node post.mjs --limit 5            cap for this run (never above the daily cap)
 //   node post.mjs --retry-manual       recheck groups marked needs-manual-join after you joined them by hand
 //   node post.mjs --status             print the state of every group and exit
+//   node post.mjs --state <file>       use another state file, e.g. to continue a campaign from campaigns/
+//   node post.mjs --image <file>       image attached to every post (default: posts/voucher.png, if present)
 //
 // A group is joined on one run and posted in on a later run (at least JOIN_TO_POST_HOURS apart).
 // Progress is kept in state.json, so a run can be stopped with Ctrl+C and started again.
 // Uncertain outcomes after clicking Publish become "needs-check" and are never retried
 // automatically: check those groups by hand.
+// The script does not save the post link: open the group and hover the post timestamp to get it.
 
 import { chromium } from 'playwright';
 import fs from 'node:fs';
@@ -26,13 +29,21 @@ import { fileURLToPath } from 'node:url';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const GROUPS_FILE = path.join(DIR, 'groups.json');
-const STATE_FILE = path.join(DIR, 'state.json');
+const STATE_FILE = path.resolve(DIR, optionEarly('--state') ?? 'state.json');
 const POSTS_DIR = path.join(DIR, 'posts');
 const PROFILE_DIR = path.join(DIR, '.chrome-profile');
 const SHOTS_DIR = path.join(DIR, 'screenshots');
+const DEFAULT_IMAGE = path.join(POSTS_DIR, 'voucher.png');
 
-// Joins and publishes together, per local calendar day.
-const DAILY_CAP = 12;
+// Read before the helpers below exist, because STATE_FILE is needed at the top.
+function optionEarly(name) {
+  const i = process.argv.indexOf(name);
+  return i < 0 ? null : process.argv[i + 1];
+}
+
+// Joins and publishes together, per local calendar day. On 23.12.2026 we made 40 actions
+// (16 joins, 24 posts) with 8-20 minute pauses and Facebook showed no warning.
+const DAILY_CAP = 30;
 const JOIN_TO_POST_HOURS = 3;
 const BLOCK_COOLDOWN_HOURS = 24;
 // Variants used for groups without their own "variant" in groups.json.
@@ -63,12 +74,14 @@ const RETRY_MANUAL = flag('--retry-manual');
 const ONLY = option('--only', null);
 const LIMIT = Math.min(DAILY_CAP, Math.floor(positiveNumber('--limit', DAILY_CAP)));
 // Pause between groups, in minutes. Random within the range so the pattern is less regular.
-const PAUSE_MIN = positiveNumber('--pause-min', 4);
-const PAUSE_MAX = Math.max(PAUSE_MIN, positiveNumber('--pause-max', 9));
+const PAUSE_MIN = positiveNumber('--pause-min', 8);
+const PAUSE_MAX = Math.max(PAUSE_MIN, positiveNumber('--pause-max', 20));
+const IMAGE = option('--image', fs.existsSync(DEFAULT_IMAGE) ? DEFAULT_IMAGE : null);
+if (IMAGE && !fs.existsSync(IMAGE)) fail(`Image not found: ${IMAGE}`);
 
 // Final states: the script never touches these groups again.
 // "publishing" is written just before the Publish click, so a crash there never leads to a second post.
-const DONE = new Set(['posted', 'post-pending-approval', 'skipped', 'publishing', 'needs-check']);
+const DONE = new Set(['posted', 'post-pending-approval', 'post-declined', 'skipped', 'publishing', 'needs-check']);
 if (!RETRY_MANUAL) DONE.add('needs-manual-join');
 
 const loadJson = (file, fallback) => (fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : fallback);
@@ -171,8 +184,8 @@ const RE = {
   publish: /^(Opublikuj|Post)$/i,
   discard: /^(Odrzuć|Discard|Opuść|Leave)$/i,
   joinDialog: /pytani|odpowie|zasad|regulamin|question|answer|rules/i,
-  block: /tymczasowo zablokowan|You're Temporarily Blocked|We limit how often|Ograniczamy częstotliwość|Nie możesz teraz publikować|You can't post right now/i,
-  pending: /oczekuje na zatwierdzenie|czeka na zatwierdzenie|zostanie sprawdzony przez administrator|pending approval/i,
+  block: /tymczasowo zablokowan|You're Temporarily Blocked|We limit how often|Ograniczamy częstotliwość|Nie możesz teraz publikować|You can't post right now|wbrew naszym standardom|goes against our Community Standards|oznaczon\S* jako spam|marked as spam/i,
+  pending: /oczekuje na zatwierdzenie|czeka na zatwierdzenie|zostanie sprawdzony przez administrator|przesłany do administrator|pending approval|submitted to (the )?(group )?admins/i,
 };
 
 const main = () => page.locator('div[role="main"]').first();
@@ -287,6 +300,21 @@ async function publish(group, text) {
   // Time for Facebook to build the link preview.
   await sleep(rand(5000, 8000));
 
+  if (IMAGE) {
+    // The hidden file input behind "Zdjęcie/film". Clicking the button would open the system file picker.
+    await dialog().locator('input[type="file"]').first().setInputFiles(IMAGE);
+    await sleep(rand(4000, 6000));
+    const images = await dialog()
+      .locator('img')
+      .evaluateAll((imgs) => imgs.filter((img) => img.naturalWidth > 300).length)
+      .catch(() => 0);
+    if (images !== 1) {
+      await shot(group, 'image-mismatch');
+      await closeComposer();
+      return { status: 'error', note: `Expected 1 attached image, found ${images}, nothing published` };
+    }
+  }
+
   // The box must hold exactly the post text. This is what rules out a doubled or mixed post,
   // for example when Facebook restores an old draft after the box was cleared.
   const inBox = await box.innerText().catch(() => '');
@@ -324,7 +352,7 @@ async function publish(group, text) {
     if (await visible(dialog().locator('div[contenteditable="true"][role="textbox"]'))) {
       return { status: 'needs-check', note: 'Composer still open after Publish, check the group by hand' };
     }
-    return { status: 'posted' };
+    return { status: 'posted', note: 'Published. Add postUrl by hand from the post timestamp' };
   } catch (err) {
     return { status: 'needs-check', note: `After Publish click: ${errorText(err)}` };
   }
@@ -381,7 +409,8 @@ try {
     }
     log(`  ${result.status}${result.note ? `: ${result.note}` : ''}`);
     const { blocked, ...data } = result;
-    saveGroup(group, { ...data, note: data.note ?? null, variant });
+    // A result without a note keeps the note already stored for the group.
+    saveGroup(group, { ...data, variant });
     used += state.actions.length - before;
 
     // Facebook warns or blocks when it sees too much activity. Stop and refuse to run for a while.

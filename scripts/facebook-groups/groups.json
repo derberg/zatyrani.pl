@@ -124,7 +124,7 @@
     "members": "265",
     "category": "bieganie-slask",
     "approved": false,
-    "note": "Mało aktywna, służy głównie reklamom biura podróży admina; odrzucona przez organizatora"
+    "note": "Mało aktywna, głównie reklamy. Odrzucona przez organizatora"
   },
   {
     "id": "262402483950618",
@@ -159,7 +159,7 @@
     "members": "86",
     "category": "bieganie-slask",
     "approved": true,
-    "variant": 1,
+    "variant": 3,
     "rulesCheck": {
       "date": "2026-12-20",
       "verdict": "ok",
@@ -181,7 +181,7 @@
       "why": "Opis: kontakt chętnych na zawody, brak zasad",
       "activity": "?"
     },
-    "note": "Ponad 50 km od Nieborowic (Bielsko-Biała)"
+    "note": "Ponad 50 km od Nieborowic (Bielsko-Biała). Jesteśmy członkami, bo dołączyliśmy przed przyjęciem limitu 50 km"
   },
   {
     "id": "527032668122396",
@@ -191,7 +191,7 @@
     "members": "43",
     "category": "bieganie-slask",
     "approved": false,
-    "note": "Własna grupa użytkownika – nie publikować w kampaniach"
+    "note": "Nasza grupa ZATYRANI. Nie publikować w kampaniach"
   },
   {
     "id": "1051607110730898",
@@ -207,7 +207,7 @@
       "why": "Opis: udostępniajmy biegi w rejonie",
       "activity": "?"
     },
-    "note": "Ponad 50 km od Nieborowic – pominięta (limit 50 km)"
+    "note": "Ponad 50 km od Nieborowic. Jesteśmy członkami, bo dołączyliśmy przed przyjęciem limitu 50 km"
   },
   {
     "id": "776639600967523",
@@ -223,7 +223,7 @@
       "why": "Grupa o zawodach, brak zasad",
       "activity": "55/mies."
     },
-    "note": "Ponad 50 km od Nieborowic – pominięta (limit 50 km)"
+    "note": "Ponad 50 km od Nieborowic. Jesteśmy członkami, bo dołączyliśmy przed przyjęciem limitu 50 km"
   },
   {
     "id": "631578058062385",
@@ -384,7 +384,7 @@
       "why": "Opis: info o wydarzeniach sportowo-rekreacyjnych",
       "activity": "8/mies."
     },
-    "note": "Ponad 50 km od Nieborowic – pominięta (limit 50 km)"
+    "note": "Ponad 50 km od Nieborowic. Jesteśmy członkami, bo dołączyliśmy przed przyjęciem limitu 50 km"
   },
   {
     "id": "780142298847301",
